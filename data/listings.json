@@ -218,15 +218,15 @@
     "floor": 7,
     "totalFloor": 46,
     "area": 84.05,
-    "layout": "4房(含加蓋)",
-    "price": 6600,
-    "unit": 90.17,
+    "layout": "4房2廳3衛3室",
+    "price": 6300,
+    "unit": null,
     "parking": true,
     "owner": false,
     "yq": true,
     "new": false,
-    "updated": "2026-11-02",
-    "sourceVerified": "2026-10-25直接Fetch核實信義9524XN與永慶YC1233715均仍有刊登，7F/46F、84.05坪、6,600萬。",
+    "updated": "2026-11-29",
+    "sourceVerified": "2026-11-29直接Fetch信義9524XN：現價6,300萬、84.05坪、7F/46F、4房2廳3衛3室；與前次主檔6,600萬同一信義案件編號及樓層/坪數，確認降價300萬。樂屋列表另顯示原開價6,800萬→6,300萬。",
     "sources": {
       "591": false,
       "信義": true,
@@ -235,7 +235,18 @@
       "中信": false,
       "永慶": true
     },
-    "history": [],
+    "history": [
+      {
+        "date": "2026-11-29",
+        "price": 6300,
+        "oldPrice": 6600,
+        "change": -300,
+        "percent": -4.55,
+        "platform": "信義房屋",
+        "listingId": "9524XN",
+        "url": "https://www.sinyi.com.tw/buy/house/9524XN"
+      }
+    ],
     "links": {
       "信義": "https://www.sinyi.com.tw/buy/house/9524XN",
       "樂屋": "https://community.rakuya.com.tw/2276/sell/info?ehid=08d32d300679720&from=communitySearchSell",
@@ -245,8 +256,8 @@
       "信義": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://www.sinyi.com.tw/buy/house/9524XN"
       },
       "樂屋": {
@@ -272,10 +283,12 @@
     "listingIds": [
       "ng-match-09"
     ],
-    "changeNote": "信義頁可見歷史價格6,800萬→6,600萬（-200萬，約-2.94%），實際變價日期未標示；本輪未確認今日降價。",
+    "changeNote": "🔻2026-11-29信義房屋9524XN同案前次主檔6,600萬→現價6,300萬，下降300萬元、約4.55%；樂屋列表顯示原開價6,800萬→6,300萬，累計下降500萬元、約7.35%。信義頁未提供可核實單價，車位含公設坪數17.51坪，車位價格未揭露。",
     "building": "B棟",
-    "lastChecked": "2026-11-02T09:01:58+08:00",
-    "status": "active"
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "status": "active",
+    "parkingArea": 17.51,
+    "parkingPrice": null
   },
   {
     "id": "ng-1368",
@@ -285,15 +298,15 @@
     "floor": 6,
     "totalFloor": 40,
     "area": 12.85,
-    "layout": "2房(含加蓋1房)",
+    "layout": "1房1廳1衛（另有加蓋1房描述）",
     "price": 1368,
     "unit": 106.46,
     "parking": false,
     "owner": false,
     "yq": null,
     "new": false,
-    "updated": "2026-11-02",
-    "sourceVerified": "信義房屋＋樂屋網交叉核實；永慶尚未確認",
+    "updated": "2026-11-29",
+    "sourceVerified": "2026-11-29直接Fetch信義4813PN：1,368萬、12.85坪、6F/40F、1房1廳1衛（另有加蓋1房描述）、建坪單價106.46萬/坪、朝向西北。",
     "sources": {
       "591": false,
       "信義": true,
@@ -311,8 +324,8 @@
       "信義": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://www.sinyi.com.tw/buy/house/4813PN"
       },
       "樂屋": {
@@ -333,7 +346,9 @@
     ],
     "building": "A棟",
     "status": "active",
-    "lastChecked": "2026-11-02T09:01:58+08:00"
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "orientation": "西北",
+    "age": 16.3
   },
   {
     "id": "ng-1728",
@@ -420,15 +435,15 @@
     "floor": 6,
     "totalFloor": 40,
     "area": 12.85,
-    "layout": "1房",
+    "layout": "1房1廳1衛",
     "price": 1638,
     "unit": 127.47,
     "parking": false,
     "owner": false,
     "yq": null,
     "new": false,
-    "updated": "2026-11-02",
-    "sourceVerified": "信義房屋＋樂屋網交叉核實；永慶尚未確認",
+    "updated": "2026-11-29",
+    "sourceVerified": "2026-11-29直接Fetch信義3508VZ：1,638萬、12.85坪、6F/40F、1房1廳1衛、建坪單價127.47萬/坪、朝向西北。",
     "sources": {
       "591": false,
       "信義": true,
@@ -446,8 +461,8 @@
       "信義": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://www.sinyi.com.tw/buy/house/3508VZ"
       },
       "樂屋": {
@@ -458,7 +473,10 @@
         "url": "https://community.rakuya.com.tw/2276/sell/info?ehid=089270299156338&from=communitySearchSell"
       }
     },
-    "building": "A棟"
+    "building": "A棟",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "orientation": "西北",
+    "age": 16.4
   },
   {
     "id": "ng-1880",
@@ -897,10 +915,10 @@
     },
     "sourceValidation": {
       "永慶": {
-        "state": "unknown",
-        "httpStatus": 403,
-        "reason": "access-blocked-or-server-error",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://buy.yungching.com.tw/house/6572663"
       },
       "樂屋社區銷售頁": {
@@ -922,8 +940,8 @@
     "status": "price_up",
     "parkingArea": 11.52,
     "managementFee": 400,
-    "lastChecked": "2026-11-02T09:01:58+08:00",
-    "changeNote": "🔺2026-11-02永慶房屋同一案件網址6572663直接頁由前次快照4,888萬更新為5,198萬，增加310萬元、約6.34%。永慶頁目前74.33坪、7F/12F、4房2廳2衛、車位11.52坪、管理費400元/月。樂屋社區列表仍見4,888萬元/74.34坪版本，保留來源差異，不覆蓋。"
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "changeNote": "前次快照已確認永慶6572663由4,888萬升至5,198萬；本輪永慶個別頁仍為5,198萬，沒有今日新漲價。樂屋社區列表仍顯示4,888萬/74.34坪版本，列為跨平台價格差異，不覆蓋永慶直接頁。"
   },
   {
     "id": "pc-b-2280",
@@ -1106,8 +1124,8 @@
     "owner": false,
     "yq": true,
     "new": false,
-    "status": "active",
-    "updated": "2026-09-04",
+    "status": "gone_pending",
+    "updated": "2026-11-29",
     "sourceVerified": "2026-09-04：永慶社區頁與樂屋網交叉核實",
     "sources": {
       "591": true,
@@ -1138,8 +1156,9 @@
     },
     "lastStatusChange": "2026-11-02",
     "changeNote": "⚠️ 2026-11-02沿用前次列表核對：原刊登未能在目前社區待售清單中重新識別；僅標消失待確認，不判定售出。",
-    "lastChecked": "2026-11-02T09:01:58+08:00",
-    "competitorStatus": "永慶同戶刊登狀態未核實；待確認前不列競業開發名單"
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "competitorStatus": "永慶同戶刊登狀態未核實；待確認前不列競業開發名單",
+    "verificationNote": "；2026-11-29永慶社區待售頁顯示0筆，欣璞綻樂屋列表未見原49.42坪版本／榮耀交響曲永慶個別頁仍可讀但社區列表0筆；標消失待確認，不判定售出。"
   },
   {
     "id": "xpd-4680-6f",
@@ -1158,8 +1177,8 @@
     "owner": false,
     "yq": true,
     "new": false,
-    "status": "active",
-    "updated": "2026-09-04",
+    "status": "gone_pending",
+    "updated": "2026-11-29",
     "sourceVerified": "2026-09-04：永慶社區頁核實",
     "sources": {
       "591": true,
@@ -1198,8 +1217,9 @@
     },
     "lastStatusChange": "2026-11-01",
     "changeNote": "⚠️ 2026-11-02沿用前次列表核對：原刊登未能在目前社區待售清單中重新識別；僅標消失待確認，不判定售出。",
-    "lastChecked": "2026-11-02T09:01:58+08:00",
-    "competitorStatus": "永慶同戶刊登狀態未核實；待確認前不列競業開發名單"
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "competitorStatus": "永慶同戶刊登狀態未核實；待確認前不列競業開發名單",
+    "verificationNote": "；2026-11-29永慶社區待售頁顯示0筆，欣璞綻樂屋列表未見原49.42坪版本／榮耀交響曲永慶個別頁仍可讀但社區列表0筆；標消失待確認，不判定售出。"
   },
   {
     "id": "ryxq-5068-2f",
@@ -1218,8 +1238,8 @@
     "owner": false,
     "yq": true,
     "new": false,
-    "status": "active",
-    "updated": "2026-09-04",
+    "status": "gone_pending",
+    "updated": "2026-11-29",
     "sourceVerified": "2026-09-04：永慶案件 YC1255301",
     "sources": {
       "永慶": true
@@ -1239,8 +1259,8 @@
     },
     "lastStatusChange": "2026-11-01",
     "changeNote": "2026-11-01重新直接核實永慶個別頁仍在售；本輪無價格變動。",
-    "lastChecked": "2026-11-02T09:01:58+08:00",
-    "verificationNote": "2026-11-01重新直接Fetch永慶YC1255301：仍在售，5,068萬、75.76坪、2F/15F、4房2廳2衛、雙車位24.64坪，車位價合計600萬。",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "verificationNote": "2026-11-01重新直接Fetch永慶YC1255301：仍在售，5,068萬、75.76坪、2F/15F、4房2廳2衛、雙車位24.64坪，車位價合計600萬。；2026-11-29永慶社區待售頁顯示0筆，欣璞綻樂屋列表未見原49.42坪版本／榮耀交響曲永慶個別頁仍可讀但社區列表0筆；標消失待確認，不判定售出。",
     "competitorStatus": "🟦永慶有刊登；排除競業開發名單"
   },
   {
@@ -2302,17 +2322,17 @@
     "groupId": "lry-3080-2f",
     "community": "綠如意",
     "block": "棟別待確認",
-    "floor": 2,
+    "floor": null,
     "totalFloor": 16,
-    "area": 50.5,
-    "layout": "3房2廳1衛",
-    "price": 3080,
-    "unit": 73.2,
+    "area": null,
+    "layout": "3房（個別頁標題/文案，待補格局）",
+    "price": null,
+    "unit": null,
     "parking": true,
     "parkingArea": 11.84,
-    "status": "active",
+    "status": "candidate",
     "new": false,
-    "updated": "2026-11-02",
+    "updated": "2026-11-29",
     "sources": {
       "591": true
     },
@@ -2324,10 +2344,9 @@
       "591": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T09:01:58+08:00",
-        "url": "https://sale.591.com.tw/home/house/detail/2/21150491.html",
-        "note": "S21150491有效至2026-12-27；個別頁欄位遮蔽，591社區列表仍列為綠如意候選。"
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21150491.html"
       },
       "591社區列表": {
         "state": "active",
@@ -2351,12 +2370,13 @@
       "S20454970"
     ],
     "listingCountOn591": 4,
-    "sourceVerified": "2026-10-31直接核實591 S21150491：綠如意2F/16F、50.5坪含車位、3房2廳1衛、3,080萬元，頁面有效至2026-12-27。",
-    "lastChecked": "2026-11-02T09:01:58+08:00",
-    "matchStatus": "社區列表候選待直連：主檔3,080萬/50.5坪與591列表61.0萬/坪卡片吻合；原直連S20904980對應另一張73.2萬/坪卡片，已拆開不強制合併。",
+    "sourceVerified": "2026-11-29直接Fetch591 S21150491：有效至2026-12-27、最近更新約7小時前，車位11.84坪平面式；價格、坪數、樓層未揭露。",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "matchStatus": "個別頁仍有效至2026-12-27，但價格/坪數/樓層欄位遮蔽；不得沿用舊3,080萬作現價",
     "yq": null,
     "verificationNote": "2026-10-27更正來源關聯：S20904980標題與73.2萬/坪卡片對應，主檔3,080萬/50.5坪約61.0萬/坪，不能合併；本案暫列候選，待找到正確直連。",
-    "agent": "陽陞不動產經紀有限公司"
+    "agent": "陽陞不動產經紀有限公司",
+    "parkingType": "平面式"
   },
   {
     "id": "kz-5688-14f",
@@ -2631,7 +2651,7 @@
     "owner": false,
     "yq": null,
     "status": "active",
-    "updated": "2026-11-02",
+    "updated": "2026-11-29",
     "sources": {
       "591": true,
       "信義": false,
@@ -2647,7 +2667,7 @@
       "永慶": "https://buy.yungching.com.tw/house/1282388",
       "住商": "https://www.hbhousing.com.tw/detail?sn=WS76225"
     },
-    "sourceVerified": "2026-09-29跨平台掃描：目前平台在售證據；案件直連尚待補齊，不將其視為100%逐案核實。",
+    "sourceVerified": "2026-11-29直接Fetch住商WS76225：2,115萬、25.36坪、11F/14F、2房2廳1衛、車位2.83坪塔式、管理費2,254元/月、座北朝南。",
     "sourceValidation": {
       "永慶": {
         "state": "unknown",
@@ -2659,13 +2679,18 @@
       "住商": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://www.hbhousing.com.tw/detail?sn=WS76225"
       }
     },
     "new": false,
-    "competitorStatus": "暫不列競業開發名單：永慶現售狀態本輪未核實，需重新取得個別頁後判定。"
+    "competitorStatus": "暫不列競業開發名單：永慶現售狀態本輪未核實，需重新取得個別頁後判定。",
+    "parkingType": "塔式",
+    "managementFee": 2254,
+    "orientation": "座北朝南",
+    "age": 1.3,
+    "lastChecked": "2026-11-29T09:57:52+08:00"
   },
   {
     "id": "yongkang-1980",
@@ -2681,25 +2706,28 @@
     "owner": false,
     "yq": null,
     "status": "active",
-    "updated": "2026-11-02",
+    "updated": "2026-11-29",
     "sources": {
       "中信": true
     },
     "links": {
       "中信": "https://buy.cthouse.com.tw/house/2080902.html"
     },
-    "sourceVerified": "2026-10-09晚間依中信2080902直接頁修正樓層與坪數；舊主資料12F/21.84坪與直接頁不符。",
+    "sourceVerified": "2026-11-29直接Fetch中信2080902：1,980萬、22.54坪、11F/14F、2房2廳1衛，頁面標示含車位價格0萬。",
     "sourceValidation": {
       "中信": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://buy.cthouse.com.tw/house/2080902.html"
       }
     },
     "new": false,
-    "matchStatus": "已核實"
+    "matchStatus": "已核實",
+    "parkingArea": null,
+    "age": 1.1,
+    "lastChecked": "2026-11-29T09:57:52+08:00"
   },
   {
     "id": "yongkang-2800",
@@ -2860,19 +2888,19 @@
       "591": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://sale.591.com.tw/home/house/detail/2/20999996.html"
       }
     },
     "matchStatus": "棟別待確認／車位坪數待確認；本輪個別頁仍有效，非確認今日新上架",
-    "sourceVerified": "2026-10-29直接Fetch仍顯示有效刊登至2026-12-01；3,988萬、47.48坪、11F/43F、3房2廳2衛。門牌360號與43F矛盾，車位坪數文案10.19坪、欄位0.19坪，均維持待確認。",
+    "sourceVerified": "2026-11-29直接Fetch591 S20999996仍有效至2026-12-01：3,988萬、47.48坪、11F/43F、3房2廳2衛1陽台、車位文案10.19坪、管理費3,110元/月。門牌360號與43F矛盾，棟別仍待確認。",
     "verificationNote": "2026-10-29直接Fetch仍顯示有效刊登至2026-12-01；3,988萬、47.48坪、11F/43F、3房2廳2衛。門牌360號與43F矛盾，車位坪數文案10.19坪、欄位0.19坪，均維持待確認。",
     "agent": "王昱翔／台灣房屋南港三井世貿店",
     "brokerage": "兆鴻不動產仲介有限公司",
     "validUntil": "2026-12-01",
     "yqCheck": "未完成跨平台全量核對",
-    "lastChecked": "2026-10-29T09:04:06+08:00",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
     "parkingAreaNote": "刊登文案10.19坪，另一欄位顯示0.19坪，待確認",
     "blockStatus": "待確認",
     "building": "棟別待確認（360號／43F矛盾）"
@@ -2881,14 +2909,14 @@
     "id": "ng-candidate-s20884530",
     "groupId": "ng-candidate-s20884530",
     "community": "板橋新巨蛋",
-    "block": "棟別待確認",
+    "block": "D區",
     "floor": null,
-    "totalFloor": null,
+    "totalFloor": 43,
     "area": null,
     "layout": "4房（文案稱雙廳雙衛，待核實）",
     "price": null,
     "unit": null,
-    "parking": null,
+    "parking": false,
     "parkingArea": null,
     "parkingPrice": null,
     "managementFee": 1147,
@@ -2897,9 +2925,9 @@
     "owner": true,
     "yq": null,
     "new": false,
-    "status": "candidate",
-    "matchStatus": "待確認／疑似重複候選",
-    "updated": "2026-11-02",
+    "status": "active",
+    "matchStatus": "屋主自售個別頁仍有效；門牌可歸D棟，價格/坪數/樓層仍遮蔽，尚待跨平台戶別核對",
+    "updated": "2026-11-29",
     "sources": {
       "591": true,
       "信義": false,
@@ -2917,24 +2945,24 @@
     "validUntil": "2026-12-09",
     "agent": "馬先生（屋主自售）",
     "brokerage": "屋主自售",
-    "possibleDuplicateIds": [
-      "ng-6800",
-      "ng-6600"
-    ],
+    "possibleDuplicateIds": [],
     "sourceValidation": {
       "591": {
         "state": "active",
         "httpStatus": 200,
-        "reason": "ok",
-        "checkedAt": "2026-11-02T15:25:01.864055+08:00",
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
         "url": "https://sale.591.com.tw/home/house/detail/2/20884530.html"
       }
     },
-    "sourceVerified": "2026-10-25直接讀取個別案件頁；有效刊登期內，但核心欄位仍有遮蔽。",
-    "verificationNote": "屋主自售四房候選；價格、坪數、樓層與門牌未讀出，無法排除與主檔四房案重複，未合併、未計入已確認唯一戶。",
+    "sourceVerified": "2026-11-29直接Fetch591 S20884530：有效至2026-12-09、最近更新約5分鐘前；屋主聲明仲介勿擾、管理費1,147元/月、無車位；搜尋頁門牌為文化路一段368號，依使用者棟別規則歸D棟。",
+    "verificationNote": "自售四房加工作室、雙廳雙衛；價格、建物坪數、實際樓層欄位未揭露。未確認是否有其他平台同戶刊登，暫不列為確認競業唯一戶。",
     "changeNote": "本輪納入待核實候選；不代表今日首次上架。",
-    "competitorStatus": "屋主自售候選，但戶別與永慶同戶狀態未核實；暫不計入確認競業唯一戶。",
-    "photoStatus": "照片／格局圖尚未完成跨平台比對"
+    "competitorStatus": "屋主自售候選；未找到可確認的永慶同戶刊登，但仍待戶別交叉核對",
+    "photoStatus": "照片／格局圖尚未完成跨平台比對",
+    "building": "D棟",
+    "address": "新北市板橋區文化路一段368號",
+    "lastChecked": "2026-11-29T09:57:52+08:00"
   },
   {
     "id": "yk-candidate-s21007093",
@@ -3463,11 +3491,11 @@
   {
     "id": "bq-candidate-s20979616",
     "groupId": "bq-candidate-s20979616",
-    "community": "板橋晴",
+    "community": "非指定社區（學府宏國）",
     "title": "中信板橋晴莒光電梯二房車",
     "new": false,
-    "status": "candidate",
-    "updated": "2026-11-02",
+    "status": "excluded",
+    "updated": "2026-11-29",
     "price": 2360,
     "area": null,
     "floor": null,
@@ -3502,7 +3530,7 @@
         "url": "https://community.rakuya.com.tw/55318/sell"
       }
     },
-    "matchStatus": "疑似與主案banqiao-qing-7f-3448同戶，但缺門牌/照片強識別；591列表2,360萬與樂屋2,185萬衝突，暫不合併",
+    "matchStatus": "排除：社區歸屬錯誤",
     "listingIds": [
       "S20979616"
     ],
@@ -3517,7 +3545,7 @@
       "date": null,
       "note": "社區列表顯示較之前降價7.6%，但未顯示原價與變價日期；不計入今日降價。"
     },
-    "lastChecked": "2026-10-29T09:04:06+08:00",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
     "possibleDuplicateIds": [
       "banqiao-qing-7f-3448"
     ],
@@ -3536,7 +3564,9 @@
         "note": "列表卡片顯示2,360萬→2,185萬、7F/12F、34.48坪；尚未取得個別案件頁，戶別/變價日期待核"
       }
     ],
-    "sourceVerified": "2026-10-29直接Fetch591 S20979616：刊登有效至2026-11-28，管理費6,622元/月、機械車位9.67坪可讀；個別頁價格/坪數/樓層欄位遮蔽。樂屋社區頁現價2,185萬、7F/12F、34.48坪；591列表仍顯示2,360萬及較之前降價7.6%訊號，保留價格衝突，不計今日降價."
+    "sourceVerified": "2026-10-29直接Fetch591 S20979616：刊登有效至2026-11-28，管理費6,622元/月、機械車位9.67坪可讀；個別頁價格/坪數/樓層欄位遮蔽。樂屋社區頁現價2,185萬、7F/12F、34.48坪；591列表仍顯示2,360萬及較之前降價7.6%訊號，保留價格衝突，不計今日降價.",
+    "previousCommunity": "板橋晴",
+    "exclusionReason": "2026-11-29直接Fetch個別頁標題為「中信❤️黃晨珺｜學府宏國套房｜專任❤️」，且刊登有效期至2026-11-28；非板橋晴，撤出13社區案件統計。"
   },
   {
     "id": "bq-candidate-s20866050",
@@ -4467,5 +4497,326 @@
     "matchStatus": "待確認",
     "dedupNote": "欣璞綻高樓兩房候選；目前缺價格、坪數、樓層與照片，未達合併標準。",
     "lastChecked": "2026-11-02T09:01:58+08:00"
+  },
+  {
+    "id": "ng-1828-21f-ct1977360",
+    "groupId": "ng-1828-21f",
+    "community": "板橋新巨蛋",
+    "block": "C/D待確認",
+    "building": "C/D棟待確認",
+    "floor": 21,
+    "totalFloor": 43,
+    "area": 16.37,
+    "layout": "1房1廳1衛",
+    "price": 1828,
+    "unit": 111.67,
+    "parking": false,
+    "parkingArea": null,
+    "parkingPrice": 0,
+    "age": 15.9,
+    "managementFee": null,
+    "orientation": null,
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "active",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": false,
+      "信義": false,
+      "樂居": false,
+      "樂屋": false,
+      "永慶": null,
+      "中信": true,
+      "住商": false,
+      "台灣房屋": false,
+      "好房網": false
+    },
+    "links": {
+      "中信": "https://buy.cthouse.com.tw/house/1977360.html"
+    },
+    "matchStatus": "個別頁直接核實；43F僅能縮小至C/D，缺文化路一段366/368門牌，不臆測棟別",
+    "sourceVerified": "2026-11-29直接Fetch中信1977360：新巨蛋高樓美美套房，1,828萬、16.37坪、21F/43F、1房1廳1衛、屋齡15年11個月、車位0萬。",
+    "sourceValidation": {
+      "中信": {
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://buy.cthouse.com.tw/house/1977360.html"
+      }
+    },
+    "verificationNote": "未提供完整門牌，43樓總樓層不能區分C/D棟。"
+  },
+  {
+    "id": "qny-2798-15f-rakuya",
+    "groupId": "qny-2798-15f",
+    "community": "板橋千禧園",
+    "block": "主棟",
+    "floor": 15,
+    "totalFloor": 15,
+    "area": 29.52,
+    "layout": "2房2廳1衛",
+    "price": 2798,
+    "unit": 94.78,
+    "parking": false,
+    "parkingArea": null,
+    "parkingPrice": null,
+    "parkingNote": "個別頁稱汽車位可承租，非本案含售車位",
+    "managementFee": null,
+    "age": 19,
+    "orientation": null,
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "active",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": false,
+      "信義": false,
+      "樂居": true,
+      "樂屋": true,
+      "永慶": null,
+      "中信": false,
+      "住商": false,
+      "台灣房屋": true,
+      "好房網": false
+    },
+    "links": {
+      "樂屋": "https://community.rakuya.com.tw/1262/sell/info?ehid=0e207c361358437",
+      "樂屋社區列表": "https://community.rakuya.com.tw/1262/sell",
+      "樂居社區列表": "https://www.leju.com.tw/community_list?city=F&area=F220&oid=Ldc7118222c2b2"
+    },
+    "matchStatus": "樂屋個別頁直接核實，社區列表顯示1筆；591待售0筆，跨平台唯一戶仍待核",
+    "sourceVerified": "2026-11-29直接Fetch樂屋個別頁：29.52坪、15F/15F、2房2廳1衛、單價94.78萬/坪；社區列表顯示總價2,798萬、目前共1筆待售。車位可承租，未列入含售車位。",
+    "sourceValidation": {
+      "樂屋": {
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://community.rakuya.com.tw/1262/sell/info?ehid=0e207c361358437"
+      }
+    }
+  },
+  {
+    "id": "pc-b-950-2f-s21291119",
+    "groupId": "pc-b-950-2f",
+    "community": "板橋公園世紀",
+    "block": "B區",
+    "floor": null,
+    "totalFloor": null,
+    "area": 12.86,
+    "layout": "1房1廳1衛",
+    "price": 950,
+    "unit": 73.89,
+    "parking": null,
+    "parkingArea": null,
+    "parkingPrice": null,
+    "managementFee": null,
+    "age": 26.8,
+    "orientation": null,
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "active",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": true,
+      "信義": false,
+      "樂居": false,
+      "樂屋": false,
+      "永慶": null,
+      "中信": false,
+      "住商": false,
+      "台灣房屋": false,
+      "好房網": false
+    },
+    "links": {
+      "591": "https://sale.591.com.tw/home/house/detail/2/21291119.html",
+      "591社區列表": "https://market.591.com.tw/29134/sale"
+    },
+    "matchStatus": "591個別頁直接核實950萬/12.86坪；B區列表同時出現3個950萬相似卡片，可能重複，未取得戶別/照片前不合併",
+    "sourceVerified": "2026-11-29直接Fetch591 S21291119：有效至2027-01-19，總價950萬、建坪約12.86坪、單價約73.89萬/坪、獨立套房；B區社區列表出現三個同價相似版本，樓層待核。",
+    "sourceValidation": {
+      "591": {
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21291119.html"
+      }
+    }
+  },
+  {
+    "id": "ng-candidate-s21038916",
+    "groupId": "ng-candidate-s21038916",
+    "community": "板橋新巨蛋",
+    "block": "棟別待確認",
+    "floor": null,
+    "totalFloor": null,
+    "area": null,
+    "layout": "3房（標題）",
+    "price": null,
+    "unit": null,
+    "parking": true,
+    "parkingArea": 8.75,
+    "parkingType": "平面式",
+    "parkingPrice": null,
+    "managementFee": null,
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "candidate",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": true
+    },
+    "links": {
+      "591": "https://sale.591.com.tw/home/house/detail/2/21038916.html"
+    },
+    "validUntil": "2026-12-07",
+    "matchStatus": "個別頁仍有效，價格/建物坪數/樓層欄位遮蔽；待跨平台去重",
+    "sourceVerified": "2026-11-29直接Fetch591 S21038916：有效至2026-12-07，標題三房平車，車位8.75坪平面式；價格/坪數/樓層未讀出。",
+    "sourceValidation": {
+      "591": {
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21038916.html"
+      }
+    }
+  },
+  {
+    "id": "ng-candidate-s21229015",
+    "groupId": "ng-candidate-s21229015",
+    "community": "板橋新巨蛋",
+    "block": "棟別待確認",
+    "floor": null,
+    "totalFloor": null,
+    "area": null,
+    "layout": "4房（標題）",
+    "price": null,
+    "unit": null,
+    "parking": true,
+    "parkingArea": 10.19,
+    "parkingType": "平面式",
+    "parkingPrice": null,
+    "managementFee": 4358,
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "candidate",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": true,
+      "中信": true
+    },
+    "links": {
+      "591": "https://sale.591.com.tw/home/house/detail/2/21229015.html"
+    },
+    "validUntil": "2027-01-09",
+    "agent": "何美惠",
+    "brokerage": "中信房屋新埔加盟店",
+    "matchStatus": "個別頁有效，總價/坪數/樓層遮蔽；與B棟7F/84.05坪6,300萬案件不強制合併",
+    "sourceVerified": "2026-11-29直接Fetch591 S21229015：有效至2027-01-09，4房高樓景觀，車位10.19坪平面式，管理費4,358元/月；總價/坪數/樓層未讀出。",
+    "sourceValidation": {
+      "591": {
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21229015.html"
+      }
+    }
+  },
+  {
+    "id": "wh-candidate-s20940094",
+    "groupId": "wh-candidate-s20940094",
+    "community": "板橋文化勳章",
+    "block": "主棟待確認",
+    "floor": null,
+    "totalFloor": null,
+    "area": null,
+    "layout": "4房（標題）",
+    "price": null,
+    "unit": null,
+    "parking": true,
+    "parkingArea": null,
+    "parkingType": "平面式（原始欄位疑似0.422坪，待核）",
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "candidate",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": true
+    },
+    "links": {
+      "591": "https://sale.591.com.tw/home/house/detail/2/20940094.html"
+    },
+    "validUntil": "2027-01-03",
+    "matchStatus": "Exa Fetch讀到有效期，但Tavily Extract回傳頁面不存在；狀態衝突，未列確認在售",
+    "sourceVerified": "2026-11-29 Exa Fetch讀到591 S20940094有效期2027-01-03與四房平車標題；同日Tavily Extract回傳404頁面不存在，需人工/下一輪再核，暫列候選。",
+    "sourceValidation": {
+      "591": {
+        "state": "conflict",
+        "httpStatus": null,
+        "reason": "Exa頁面顯示有效期但Tavily Extract回傳404",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://sale.591.com.tw/home/house/detail/2/20940094.html"
+      }
+    }
+  },
+  {
+    "id": "bq-candidate-s21326001",
+    "groupId": "bq-candidate-s21326001",
+    "community": "板橋晴",
+    "block": "主棟待確認",
+    "floor": null,
+    "totalFloor": null,
+    "area": null,
+    "layout": "2房（標題）",
+    "price": null,
+    "unit": null,
+    "parking": true,
+    "parkingArea": 9.67,
+    "parkingType": "機械式",
+    "parkingPrice": null,
+    "managementFee": 0,
+    "owner": false,
+    "yq": null,
+    "new": false,
+    "status": "candidate",
+    "updated": "2026-11-29",
+    "lastChecked": "2026-11-29T09:57:52+08:00",
+    "sources": {
+      "591": true
+    },
+    "links": {
+      "591": "https://sale.591.com.tw/home/house/detail/2/21326001.html",
+      "591社區列表": "https://market.591.com.tw/104765/sale"
+    },
+    "validUntil": "2027-01-25",
+    "agent": "吳志豪",
+    "brokerage": "全國不動產板橋加盟店",
+    "matchStatus": "個別頁有效至2027-01-25，2房、機械車位9.67坪、管理費無；價格/坪數/樓層遮蔽，與其他板橋晴2房候選不合併",
+    "sourceVerified": "2026-11-29直接Fetch591 S21326001：有效至2027-01-25，標題2房車，機械車位9.67坪、管理費無；總價/建坪/樓層未讀出。",
+    "sourceValidation": {
+      "591": {
+        "state": "active",
+        "httpStatus": 200,
+        "reason": "direct page read",
+        "checkedAt": "2026-11-29T09:57:52+08:00",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21326001.html"
+      }
+    }
   }
 ]
