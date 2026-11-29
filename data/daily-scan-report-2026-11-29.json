@@ -693,19 +693,32 @@
   "websiteUpdate": {
     "repository": "bryanko1221/trackcase",
     "repositoryWrites": "success",
-    "pagesDeployment": "pending",
-    "publicVerification": "pending"
+    "pagesDeployment": "success",
+    "publicVerification": "success_live_verified",
+    "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+    "checkedAt": "2026-11-29T10:08:19+08:00"
   },
   "websiteVerification": {
-    "status": "pending",
-    "checkedAt": null,
+    "status": "success_live_verified",
+    "checkedAt": "2026-11-29T10:08:19+08:00",
     "repositoryWrites": "success",
-    "pagesDeployment": "pending",
-    "publicHomepage": "pending",
-    "dailyReport": "pending",
-    "currentReportPointer": "pending",
-    "listingsData": "pending",
-    "sourceStatus": "pending"
+    "pagesDeployment": "success",
+    "publicHomepage": "success",
+    "dailyReport": "success",
+    "currentReportPointer": "success",
+    "listingsData": "success",
+    "sourceStatus": "success",
+    "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+    "checks": {
+      "homepageDate": "2026-11-29 09:57",
+      "masterRecords": 90,
+      "displayedActive": 44,
+      "newUnique": 0,
+      "priceDrops": 1,
+      "priceUps": 0,
+      "soldOrDelisted": 0,
+      "partialLabel": true
+    }
   },
   "notes": [
     "本輪實際掃描於09:55開始，晚於原定09:00；資料時間以09:57:52為準。",
@@ -716,7 +729,8 @@
     "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
     "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
     "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
-    "目前監控排程停用，本輪為單次執行。"
+    "目前監控排程停用，本輪為單次執行。",
+    "GitHub Pages部署完成；已公開讀取首頁、2026-11-29每日報告、current指標檔、listings.json與source-status.json，核對日期2026-11-29、主檔90筆、在售顯示44筆、今日降價1筆、漲價0筆、新增唯一戶0筆。"
   ],
   "countReconciliation": {
     "known591CommunityCountTotal": 64,
