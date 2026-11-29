@@ -1,7 +1,7 @@
 {
   "lastVerified": "2026-11-29",
-  "lastUpdated": "2026-11-29 09:57",
-  "note": "2026-11-29監控：主檔90筆、目前在售顯示44筆、待核實候選30筆、消失待確認15筆；確認新巨蛋B棟信義9524XN由6,600萬降至6,300萬（-300萬/-4.55%）。全13社區唯一戶數未完成，整體🟡部分完成；自動排程目前停用。",
+  "lastUpdated": "2026-11-29 10:08",
+  "note": "2026-11-29監控：主檔90筆、目前在售顯示44筆、候選30筆、消失待確認15筆；確認新巨蛋B棟信義9524XN由6,600萬降至6,300萬（-300萬/-4.55%）。GitHub Pages部署成功並已公開核對。全13社區唯一戶數未完成，整體🟡部分完成；自動排程目前停用。",
   "communities": {
     "板橋新巨蛋": {
       "591": {
@@ -1654,19 +1654,32 @@
     "websiteUpdate": {
       "repository": "bryanko1221/trackcase",
       "repositoryWrites": "success",
-      "pagesDeployment": "pending",
-      "publicVerification": "pending"
+      "pagesDeployment": "success",
+      "publicVerification": "success_live_verified",
+      "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+      "checkedAt": "2026-11-29T10:08:19+08:00"
     },
     "websiteVerification": {
-      "status": "pending",
-      "checkedAt": null,
+      "status": "success_live_verified",
+      "checkedAt": "2026-11-29T10:08:19+08:00",
       "repositoryWrites": "success",
-      "pagesDeployment": "pending",
-      "publicHomepage": "pending",
-      "dailyReport": "pending",
-      "currentReportPointer": "pending",
-      "listingsData": "pending",
-      "sourceStatus": "pending"
+      "pagesDeployment": "success",
+      "publicHomepage": "success",
+      "dailyReport": "success",
+      "currentReportPointer": "success",
+      "listingsData": "success",
+      "sourceStatus": "success",
+      "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+      "checks": {
+        "homepageDate": "2026-11-29 09:57",
+        "masterRecords": 90,
+        "displayedActive": 44,
+        "newUnique": 0,
+        "priceDrops": 1,
+        "priceUps": 0,
+        "soldOrDelisted": 0,
+        "partialLabel": true
+      }
     },
     "notes": [
       "本輪實際掃描於09:55開始，晚於原定09:00；資料時間以09:57:52為準。",
@@ -1677,7 +1690,8 @@
       "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
       "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
       "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
-      "目前監控排程停用，本輪為單次執行。"
+      "目前監控排程停用，本輪為單次執行。",
+      "GitHub Pages部署完成；已公開讀取首頁、2026-11-29每日報告、current指標檔、listings.json與source-status.json，核對日期2026-11-29、主檔90筆、在售顯示44筆、今日降價1筆、漲價0筆、新增唯一戶0筆。"
     ],
     "countReconciliation": {
       "known591CommunityCountTotal": 64,
@@ -3362,19 +3376,32 @@
     "websiteUpdate": {
       "repository": "bryanko1221/trackcase",
       "repositoryWrites": "success",
-      "pagesDeployment": "pending",
-      "publicVerification": "pending"
+      "pagesDeployment": "success",
+      "publicVerification": "success_live_verified",
+      "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+      "checkedAt": "2026-11-29T10:08:19+08:00"
     },
     "websiteVerification": {
-      "status": "pending",
-      "checkedAt": null,
+      "status": "success_live_verified",
+      "checkedAt": "2026-11-29T10:08:19+08:00",
       "repositoryWrites": "success",
-      "pagesDeployment": "pending",
-      "publicHomepage": "pending",
-      "dailyReport": "pending",
-      "currentReportPointer": "pending",
-      "listingsData": "pending",
-      "sourceStatus": "pending"
+      "pagesDeployment": "success",
+      "publicHomepage": "success",
+      "dailyReport": "success",
+      "currentReportPointer": "success",
+      "listingsData": "success",
+      "sourceStatus": "success",
+      "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+      "checks": {
+        "homepageDate": "2026-11-29 09:57",
+        "masterRecords": 90,
+        "displayedActive": 44,
+        "newUnique": 0,
+        "priceDrops": 1,
+        "priceUps": 0,
+        "soldOrDelisted": 0,
+        "partialLabel": true
+      }
     },
     "notes": [
       "本輪實際掃描於09:55開始，晚於原定09:00；資料時間以09:57:52為準。",
@@ -3385,7 +3412,8 @@
       "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
       "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
       "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
-      "目前監控排程停用，本輪為單次執行。"
+      "目前監控排程停用，本輪為單次執行。",
+      "GitHub Pages部署完成；已公開讀取首頁、2026-11-29每日報告、current指標檔、listings.json與source-status.json，核對日期2026-11-29、主檔90筆、在售顯示44筆、今日降價1筆、漲價0筆、新增唯一戶0筆。"
     ],
     "countReconciliation": {
       "known591CommunityCountTotal": 64,
@@ -3440,6 +3468,7 @@
         "中信": 5
       },
       "directPagesRead": 8,
+      "masterActiveRecords": 22,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3449,6 +3478,7 @@
         "591": 1
       },
       "directPagesRead": 1,
+      "masterActiveRecords": 1,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3461,6 +3491,7 @@
         "永慶_BC區": 3
       },
       "directPagesRead": 2,
+      "masterActiveRecords": 5,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3472,6 +3503,7 @@
         "永慶": 0
       },
       "directPagesRead": 0,
+      "masterActiveRecords": 4,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3482,6 +3514,7 @@
         "永慶": 0
       },
       "directPagesRead": 1,
+      "masterActiveRecords": 1,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3491,6 +3524,7 @@
         "591": 2
       },
       "directPagesRead": 0,
+      "masterActiveRecords": 1,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3501,6 +3535,7 @@
         "永慶": 0
       },
       "directPagesRead": 1,
+      "masterActiveRecords": 0,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3511,6 +3546,7 @@
         "樂屋": 0
       },
       "directPagesRead": 0,
+      "masterActiveRecords": 2,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3522,6 +3558,7 @@
         "樂居": 1
       },
       "directPagesRead": 1,
+      "masterActiveRecords": 1,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3534,6 +3571,7 @@
         "好房網": 0
       },
       "directPagesRead": 0,
+      "masterActiveRecords": 0,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3544,6 +3582,7 @@
         "好房網": 0
       },
       "directPagesRead": 0,
+      "masterActiveRecords": 0,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3554,6 +3593,7 @@
         "樂屋列表卡片": 13
       },
       "directPagesRead": 1,
+      "masterActiveRecords": 1,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     },
@@ -3564,6 +3604,7 @@
         "樂屋": 17
       },
       "directPagesRead": 2,
+      "masterActiveRecords": 6,
       "uniqueAfterDedup": null,
       "lastChecked": "2026-11-29"
     }
@@ -4272,19 +4313,32 @@
     "websiteUpdate": {
       "repository": "bryanko1221/trackcase",
       "repositoryWrites": "success",
-      "pagesDeployment": "pending",
-      "publicVerification": "pending"
+      "pagesDeployment": "success",
+      "publicVerification": "success_live_verified",
+      "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+      "checkedAt": "2026-11-29T10:08:19+08:00"
     },
     "websiteVerification": {
-      "status": "pending",
-      "checkedAt": null,
+      "status": "success_live_verified",
+      "checkedAt": "2026-11-29T10:08:19+08:00",
       "repositoryWrites": "success",
-      "pagesDeployment": "pending",
-      "publicHomepage": "pending",
-      "dailyReport": "pending",
-      "currentReportPointer": "pending",
-      "listingsData": "pending",
-      "sourceStatus": "pending"
+      "pagesDeployment": "success",
+      "publicHomepage": "success",
+      "dailyReport": "success",
+      "currentReportPointer": "success",
+      "listingsData": "success",
+      "sourceStatus": "success",
+      "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+      "checks": {
+        "homepageDate": "2026-11-29 09:57",
+        "masterRecords": 90,
+        "displayedActive": 44,
+        "newUnique": 0,
+        "priceDrops": 1,
+        "priceUps": 0,
+        "soldOrDelisted": 0,
+        "partialLabel": true
+      }
     },
     "notes": [
       "本輪實際掃描於09:55開始，晚於原定09:00；資料時間以09:57:52為準。",
@@ -4295,7 +4349,8 @@
       "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
       "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
       "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
-      "目前監控排程停用，本輪為單次執行。"
+      "目前監控排程停用，本輪為單次執行。",
+      "GitHub Pages部署完成；已公開讀取首頁、2026-11-29每日報告、current指標檔、listings.json與source-status.json，核對日期2026-11-29、主檔90筆、在售顯示44筆、今日降價1筆、漲價0筆、新增唯一戶0筆。"
     ],
     "countReconciliation": {
       "known591CommunityCountTotal": 64,
@@ -4346,15 +4401,26 @@
     "note": "本輪監控及GitHub Pages核對成功；每日09:00排程已暫停。"
   },
   "websiteVerification": {
-    "status": "pending",
-    "checkedAt": null,
+    "status": "success_live_verified",
+    "checkedAt": "2026-11-29T10:08:19+08:00",
     "repositoryWrites": "success",
-    "pagesDeployment": "pending",
-    "publicHomepage": "pending",
-    "dailyReport": "pending",
-    "currentReportPointer": "pending",
-    "listingsData": "pending",
-    "sourceStatus": "pending"
+    "pagesDeployment": "success",
+    "publicHomepage": "success",
+    "dailyReport": "success",
+    "currentReportPointer": "success",
+    "listingsData": "success",
+    "sourceStatus": "success",
+    "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+    "checks": {
+      "homepageDate": "2026-11-29 09:57",
+      "masterRecords": 90,
+      "displayedActive": 44,
+      "newUnique": 0,
+      "priceDrops": 1,
+      "priceUps": 0,
+      "soldOrDelisted": 0,
+      "partialLabel": true
+    }
   },
   "unverifiedPlatforms": [
     "591：已取得多個社區顯示數，但只有部分個別頁成功直讀；新巨蛋31筆差額27、欣璞綻6筆差額6、永康芬揚10筆差額10等未逐案核實。",
@@ -4383,7 +4449,9 @@
   "websiteUpdate": {
     "repository": "bryanko1221/trackcase",
     "repositoryWrites": "success",
-    "pagesDeployment": "pending",
-    "publicVerification": "pending"
+    "pagesDeployment": "success",
+    "publicVerification": "success_live_verified",
+    "deploymentRunUrl": "https://github.com/bryanko1221/trackcase/actions/runs/46214292977",
+    "checkedAt": "2026-11-29T10:08:19+08:00"
   }
 }
