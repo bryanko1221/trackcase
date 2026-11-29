@@ -1,7 +1,7 @@
 {
   "lastVerified": "2026-11-29",
   "lastUpdated": "2026-11-29 09:57",
-  "note": "2026-11-29監控：24組Search查詢、17個目標個別案件頁直接讀取、27個社區/列表頁。確認新巨蛋B棟信義9524XN由6,600萬降至6,300萬（-300萬/-4.55%）；新增主檔3筆、候選4筆；全13社區唯一戶數仍未完成，整體🟡部分完成。",
+  "note": "2026-11-29監控：主檔90筆、目前在售顯示44筆、待核實候選30筆、消失待確認15筆；確認新巨蛋B棟信義9524XN由6,600萬降至6,300萬（-300萬/-4.55%）。全13社區唯一戶數未完成，整體🟡部分完成；自動排程目前停用。",
   "communities": {
     "板橋新巨蛋": {
       "591": {
@@ -988,14 +988,15 @@
     },
     "masterRecordCount": 90,
     "masterStatusCounts": {
-      "active": 41,
+      "active": 40,
+      "price_drop": 1,
       "unmarked": 2,
       "gone_pending": 15,
       "candidate": 30,
       "price_up": 1,
       "excluded": 1
     },
-    "masterActiveRecords": 42,
+    "masterActiveRecords": 44,
     "masterCandidateRecords": 30,
     "masterGonePendingRecords": 15,
     "changes": {
@@ -1008,7 +1009,9 @@
       "activeListingRecordsAddedToMaster": 3,
       "candidateRecordsAddedToMaster": 4,
       "existingCandidatePromotedToActive": 1,
-      "wrongCommunityAttributionsExcluded": 1
+      "wrongCommunityAttributionsExcluded": 1,
+      "recordsMarkedGonePending": 3,
+      "recordsMovedToCandidate": 1
     },
     "confirmedPriceChangesToday": [
       {
@@ -1370,7 +1373,7 @@
           "S20999996文案門牌360號但總樓層43F，與A棟40F矛盾；棟別待確認。",
           "S20884530屋主自售、門牌368號，依規則歸D棟；核心價格/坪數/樓層遮蔽。"
         ],
-        "masterActiveRecords": 21,
+        "masterActiveRecords": 22,
         "masterCandidateRecords": 11,
         "uniqueAfterDedup": null,
         "status": "partial"
@@ -1415,7 +1418,7 @@
           "B區950萬元套房S21291119直接頁確認12.86坪、1房，仍有3個950萬相似卡片，待戶別/照片去重。",
           "B區四房74.33坪、7F/12F：永慶個別頁5,198萬，樂屋列表仍4,888萬；本輪沒有新變價。"
         ],
-        "masterActiveRecords": 4,
+        "masterActiveRecords": 5,
         "masterCandidateRecords": 6,
         "uniqueAfterDedup": null,
         "status": "partial"
@@ -1650,14 +1653,14 @@
     ],
     "websiteUpdate": {
       "repository": "bryanko1221/trackcase",
-      "repositoryWrites": "pending",
+      "repositoryWrites": "success",
       "pagesDeployment": "pending",
       "publicVerification": "pending"
     },
     "websiteVerification": {
       "status": "pending",
       "checkedAt": null,
-      "repositoryWrites": "pending",
+      "repositoryWrites": "success",
       "pagesDeployment": "pending",
       "publicHomepage": "pending",
       "dailyReport": "pending",
@@ -1670,7 +1673,11 @@
       "全13社區均未完成跨平台唯一戶去重，uniqueAfterDedup全部保留null，不以平台顯示數推估。",
       "只在個別頁直接讀取且仍有效者列為已確認在售；欄位遮蔽或來源狀態衝突者列候選/未核實。",
       "一次搜尋不到或社區頁顯示0筆不代表售出；消失案件只標gone_pending。",
-      "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。"
+      "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。",
+      "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
+      "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
+      "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
+      "目前監控排程停用，本輪為單次執行。"
     ],
     "countReconciliation": {
       "known591CommunityCountTotal": 64,
@@ -1682,9 +1689,9 @@
     },
     "fetchUrlRequests": null,
     "masterActiveByCommunity": {
-      "板橋新巨蛋": 21,
+      "板橋新巨蛋": 22,
       "板橋文化勳章": 1,
-      "板橋公園世紀": 4,
+      "板橋公園世紀": 5,
       "欣璞綻": 4,
       "綠如意": 1,
       "鑑築": 1,
@@ -1707,16 +1714,17 @@
       "永康芬揚兩筆11F/14F兩房分別22.54坪與25.36坪含車位，未強制合併。"
     ],
     "automationSchedule": {
-      "enabled": true,
+      "enabled": false,
       "interval": "daily 09:00",
-      "timezone": "Asia/Taipei"
+      "timezone": "Asia/Taipei",
+      "note": "目前此監控排程已停用；本次完成單次更新。"
     },
     "fieldReadabilityNote": "個別頁中價格/坪數/樓層欄位部分以變數遮蔽；不以搜尋摘要或社區頁冒充個別頁核實。"
   },
   "lastValidated": "2026-11-02 15:27",
   "validationReport": "data/batch-scan-report.json",
   "automation": {
-    "enabled": true,
+    "enabled": false,
     "interval": "daily 09:00",
     "timezone": "Asia/Taipei"
   },
@@ -2688,14 +2696,15 @@
     },
     "masterRecordCount": 90,
     "masterStatusCounts": {
-      "active": 41,
+      "active": 40,
+      "price_drop": 1,
       "unmarked": 2,
       "gone_pending": 15,
       "candidate": 30,
       "price_up": 1,
       "excluded": 1
     },
-    "masterActiveRecords": 42,
+    "masterActiveRecords": 44,
     "masterCandidateRecords": 30,
     "masterGonePendingRecords": 15,
     "changes": {
@@ -2708,7 +2717,9 @@
       "activeListingRecordsAddedToMaster": 3,
       "candidateRecordsAddedToMaster": 4,
       "existingCandidatePromotedToActive": 1,
-      "wrongCommunityAttributionsExcluded": 1
+      "wrongCommunityAttributionsExcluded": 1,
+      "recordsMarkedGonePending": 3,
+      "recordsMovedToCandidate": 1
     },
     "confirmedPriceChangesToday": [
       {
@@ -3070,7 +3081,7 @@
           "S20999996文案門牌360號但總樓層43F，與A棟40F矛盾；棟別待確認。",
           "S20884530屋主自售、門牌368號，依規則歸D棟；核心價格/坪數/樓層遮蔽。"
         ],
-        "masterActiveRecords": 21,
+        "masterActiveRecords": 22,
         "masterCandidateRecords": 11,
         "uniqueAfterDedup": null,
         "status": "partial"
@@ -3115,7 +3126,7 @@
           "B區950萬元套房S21291119直接頁確認12.86坪、1房，仍有3個950萬相似卡片，待戶別/照片去重。",
           "B區四房74.33坪、7F/12F：永慶個別頁5,198萬，樂屋列表仍4,888萬；本輪沒有新變價。"
         ],
-        "masterActiveRecords": 4,
+        "masterActiveRecords": 5,
         "masterCandidateRecords": 6,
         "uniqueAfterDedup": null,
         "status": "partial"
@@ -3350,14 +3361,14 @@
     ],
     "websiteUpdate": {
       "repository": "bryanko1221/trackcase",
-      "repositoryWrites": "pending",
+      "repositoryWrites": "success",
       "pagesDeployment": "pending",
       "publicVerification": "pending"
     },
     "websiteVerification": {
       "status": "pending",
       "checkedAt": null,
-      "repositoryWrites": "pending",
+      "repositoryWrites": "success",
       "pagesDeployment": "pending",
       "publicHomepage": "pending",
       "dailyReport": "pending",
@@ -3370,7 +3381,11 @@
       "全13社區均未完成跨平台唯一戶去重，uniqueAfterDedup全部保留null，不以平台顯示數推估。",
       "只在個別頁直接讀取且仍有效者列為已確認在售；欄位遮蔽或來源狀態衝突者列候選/未核實。",
       "一次搜尋不到或社區頁顯示0筆不代表售出；消失案件只標gone_pending。",
-      "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。"
+      "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。",
+      "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
+      "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
+      "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
+      "目前監控排程停用，本輪為單次執行。"
     ],
     "countReconciliation": {
       "known591CommunityCountTotal": 64,
@@ -3382,9 +3397,9 @@
     },
     "fetchUrlRequests": null,
     "masterActiveByCommunity": {
-      "板橋新巨蛋": 21,
+      "板橋新巨蛋": 22,
       "板橋文化勳章": 1,
-      "板橋公園世紀": 4,
+      "板橋公園世紀": 5,
       "欣璞綻": 4,
       "綠如意": 1,
       "鑑築": 1,
@@ -3407,9 +3422,10 @@
       "永康芬揚兩筆11F/14F兩房分別22.54坪與25.36坪含車位，未強制合併。"
     ],
     "automationSchedule": {
-      "enabled": true,
+      "enabled": false,
       "interval": "daily 09:00",
-      "timezone": "Asia/Taipei"
+      "timezone": "Asia/Taipei",
+      "note": "目前此監控排程已停用；本次完成單次更新。"
     },
     "fieldReadabilityNote": "個別頁中價格/坪數/樓層欄位部分以變數遮蔽；不以搜尋摘要或社區頁冒充個別頁核實。"
   },
@@ -3590,14 +3606,15 @@
     },
     "masterRecordCount": 90,
     "masterStatusCounts": {
-      "active": 41,
+      "active": 40,
+      "price_drop": 1,
       "unmarked": 2,
       "gone_pending": 15,
       "candidate": 30,
       "price_up": 1,
       "excluded": 1
     },
-    "masterActiveRecords": 42,
+    "masterActiveRecords": 44,
     "masterCandidateRecords": 30,
     "masterGonePendingRecords": 15,
     "changes": {
@@ -3610,7 +3627,9 @@
       "activeListingRecordsAddedToMaster": 3,
       "candidateRecordsAddedToMaster": 4,
       "existingCandidatePromotedToActive": 1,
-      "wrongCommunityAttributionsExcluded": 1
+      "wrongCommunityAttributionsExcluded": 1,
+      "recordsMarkedGonePending": 3,
+      "recordsMovedToCandidate": 1
     },
     "confirmedPriceChangesToday": [
       {
@@ -3972,7 +3991,7 @@
           "S20999996文案門牌360號但總樓層43F，與A棟40F矛盾；棟別待確認。",
           "S20884530屋主自售、門牌368號，依規則歸D棟；核心價格/坪數/樓層遮蔽。"
         ],
-        "masterActiveRecords": 21,
+        "masterActiveRecords": 22,
         "masterCandidateRecords": 11,
         "uniqueAfterDedup": null,
         "status": "partial"
@@ -4017,7 +4036,7 @@
           "B區950萬元套房S21291119直接頁確認12.86坪、1房，仍有3個950萬相似卡片，待戶別/照片去重。",
           "B區四房74.33坪、7F/12F：永慶個別頁5,198萬，樂屋列表仍4,888萬；本輪沒有新變價。"
         ],
-        "masterActiveRecords": 4,
+        "masterActiveRecords": 5,
         "masterCandidateRecords": 6,
         "uniqueAfterDedup": null,
         "status": "partial"
@@ -4252,14 +4271,14 @@
     ],
     "websiteUpdate": {
       "repository": "bryanko1221/trackcase",
-      "repositoryWrites": "pending",
+      "repositoryWrites": "success",
       "pagesDeployment": "pending",
       "publicVerification": "pending"
     },
     "websiteVerification": {
       "status": "pending",
       "checkedAt": null,
-      "repositoryWrites": "pending",
+      "repositoryWrites": "success",
       "pagesDeployment": "pending",
       "publicHomepage": "pending",
       "dailyReport": "pending",
@@ -4272,7 +4291,11 @@
       "全13社區均未完成跨平台唯一戶去重，uniqueAfterDedup全部保留null，不以平台顯示數推估。",
       "只在個別頁直接讀取且仍有效者列為已確認在售；欄位遮蔽或來源狀態衝突者列候選/未核實。",
       "一次搜尋不到或社區頁顯示0筆不代表售出；消失案件只標gone_pending。",
-      "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。"
+      "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。",
+      "網站靜態首頁備援區塊已同步更新，待第二次部署完成後核對。",
+      "目前此監控排程為停用狀態，本輪為已執行的單次監控。",
+      "首頁靜態備援區塊已同步至2026-11-29；待本次部署完成後公開核對。",
+      "目前監控排程停用，本輪為單次執行。"
     ],
     "countReconciliation": {
       "known591CommunityCountTotal": 64,
@@ -4284,9 +4307,9 @@
     },
     "fetchUrlRequests": null,
     "masterActiveByCommunity": {
-      "板橋新巨蛋": 21,
+      "板橋新巨蛋": 22,
       "板橋文化勳章": 1,
-      "板橋公園世紀": 4,
+      "板橋公園世紀": 5,
       "欣璞綻": 4,
       "綠如意": 1,
       "鑑築": 1,
@@ -4309,9 +4332,10 @@
       "永康芬揚兩筆11F/14F兩房分別22.54坪與25.36坪含車位，未強制合併。"
     ],
     "automationSchedule": {
-      "enabled": true,
+      "enabled": false,
       "interval": "daily 09:00",
-      "timezone": "Asia/Taipei"
+      "timezone": "Asia/Taipei",
+      "note": "目前此監控排程已停用；本次完成單次更新。"
     },
     "fieldReadabilityNote": "個別頁中價格/坪數/樓層欄位部分以變數遮蔽；不以搜尋摘要或社區頁冒充個別頁核實。"
   },
@@ -4324,7 +4348,7 @@
   "websiteVerification": {
     "status": "pending",
     "checkedAt": null,
-    "repositoryWrites": "pending",
+    "repositoryWrites": "success",
     "pagesDeployment": "pending",
     "publicHomepage": "pending",
     "dailyReport": "pending",
@@ -4358,7 +4382,7 @@
   ],
   "websiteUpdate": {
     "repository": "bryanko1221/trackcase",
-    "repositoryWrites": "pending",
+    "repositoryWrites": "success",
     "pagesDeployment": "pending",
     "publicVerification": "pending"
   }
