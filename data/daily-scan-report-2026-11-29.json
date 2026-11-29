@@ -1,0 +1,754 @@
+{
+  "reportVersion": "2026-11-29-v1",
+  "scanDate": "2026-11-29",
+  "scanStartedAt": "2026-11-29T09:55:09+08:00",
+  "scanCompletedAt": "2026-11-29T09:57:52+08:00",
+  "status": "partial",
+  "label": "🟡 部分完成",
+  "coverage_status": "partial",
+  "method": "24組Search查詢（Exa/Tavily）；Exa Fetch與Tavily Extract直接讀取個別案件頁及社區/列表頁；欄位遮蔽或來源衝突時標未核實。未使用TinyFish。此次連線工具清單未提供Firecrawl action，選擇性以Tavily Extract補抓動態頁。",
+  "searchQueries": 24,
+  "uniqueDirectFetchUrls": 44,
+  "individualListingPagesRead": 18,
+  "targetIndividualListingPagesRead": 17,
+  "communityOrListingPagesRead": 27,
+  "primaryFieldsReadable": 11,
+  "partialFields": 6,
+  "communityAttributionUncertainPages": 0,
+  "unrelatedIndividualPagesExcluded": 1,
+  "firecrawl": {
+    "available": false,
+    "scrapeExecuted": false,
+    "reason": "本次連線工具清單未提供Firecrawl action；已以Exa Fetch及Tavily Extract補抓部分動態頁。"
+  },
+  "tinyfish": {
+    "used": false,
+    "required": false
+  },
+  "masterRecordCount": 90,
+  "masterStatusCounts": {
+    "active": 41,
+    "unmarked": 2,
+    "gone_pending": 15,
+    "candidate": 30,
+    "price_up": 1,
+    "excluded": 1
+  },
+  "masterActiveRecords": 42,
+  "masterCandidateRecords": 30,
+  "masterGonePendingRecords": 15,
+  "changes": {
+    "newUniqueListingsConfirmed": 0,
+    "newUniqueListingsDiscovered": 0,
+    "priceDropsConfirmedToday": 1,
+    "priceUpsConfirmedToday": 0,
+    "soldOrDelistedConfirmed": 0,
+    "sourceStatusCorrections": 2,
+    "activeListingRecordsAddedToMaster": 3,
+    "candidateRecordsAddedToMaster": 4,
+    "existingCandidatePromotedToActive": 1,
+    "wrongCommunityAttributionsExcluded": 1
+  },
+  "confirmedPriceChangesToday": [
+    {
+      "community": "板橋新巨蛋",
+      "block": "B棟",
+      "masterId": "ng-6600",
+      "listingId": "信義房屋9524XN",
+      "platform": "信義房屋",
+      "oldPrice": 6600,
+      "newPrice": 6300,
+      "change": -300,
+      "percent": -4.55,
+      "date": "2026-11-29",
+      "area": 84.05,
+      "floor": "7F/46F",
+      "layout": "4房2廳3衛3室",
+      "parkingArea": 17.51,
+      "url": "https://www.sinyi.com.tw/buy/house/9524XN",
+      "note": "同一信義案件編號、同樓層及84.05坪主案，前次快照6,600萬，本輪直接頁6,300萬；樂屋列表另顯示原開價6,800萬→6,300萬。"
+    }
+  ],
+  "priceChangesSincePreviousSnapshot": [
+    {
+      "community": "板橋新巨蛋",
+      "block": "B棟",
+      "masterId": "ng-6600",
+      "listingId": "信義房屋9524XN",
+      "platform": "信義房屋",
+      "oldPrice": 6600,
+      "newPrice": 6300,
+      "change": -300,
+      "percent": -4.55,
+      "date": "2026-11-29",
+      "area": 84.05,
+      "floor": "7F/46F",
+      "layout": "4房2廳3衛3室",
+      "parkingArea": 17.51,
+      "url": "https://www.sinyi.com.tw/buy/house/9524XN"
+    }
+  ],
+  "priorDayConfirmedPriceChange": null,
+  "historicalPriceSignals": [
+    {
+      "community": "板橋公園世紀B區",
+      "listingId": "永慶6572663",
+      "platform": "永慶/樂屋",
+      "currentYungchingPrice": 5198,
+      "rakuyaDisplayedPrice": 4888,
+      "date": null,
+      "note": "永慶個別頁5,198萬、樂屋列表4,888萬，坪數74.33/74.34且樓層7F/12F相近；來源價差待核，不計本輪變價。"
+    }
+  ],
+  "platformCountDifferences": [
+    {
+      "community": "板橋新巨蛋",
+      "platform": "591",
+      "displayCount": 31,
+      "directIndividualPages": 4,
+      "difference": 27,
+      "note": "同社區頁31筆；一般在售51筆為不同口徑。"
+    },
+    {
+      "community": "板橋新巨蛋",
+      "platform": "信義房屋",
+      "displayCount": 8,
+      "directIndividualPages": 3,
+      "difference": 5,
+      "note": "社區頁顯示8筆，本輪直接核實3個個別頁。"
+    },
+    {
+      "community": "板橋新巨蛋",
+      "platform": "永慶房屋",
+      "displayCount": 10,
+      "directIndividualPages": 0,
+      "difference": 10,
+      "note": "社區頁顯示10筆，未逐筆讀取10個個別頁。"
+    },
+    {
+      "community": "板橋新巨蛋",
+      "platform": "樂屋網",
+      "displayCount": 13,
+      "directIndividualPages": 0,
+      "difference": 13,
+      "note": "13個刊登版本，未等同13個唯一戶。"
+    },
+    {
+      "community": "板橋新巨蛋",
+      "platform": "中信房屋",
+      "displayCount": 5,
+      "directIndividualPages": 1,
+      "difference": 4,
+      "note": "社區頁顯示5筆，本輪直接核實1977360一頁。"
+    },
+    {
+      "community": "板橋文化勳章",
+      "platform": "591",
+      "displayCount": 1,
+      "directIndividualPages": 1,
+      "difference": 0,
+      "note": "個別頁S20940094來源狀態衝突，仍列未核實。"
+    },
+    {
+      "community": "板橋公園世紀A區",
+      "platform": "591",
+      "displayCount": 6,
+      "directIndividualPages": 0,
+      "difference": 6,
+      "note": "本社區6筆，尚未逐案讀取。"
+    },
+    {
+      "community": "板橋公園世紀B區",
+      "platform": "591",
+      "displayCount": 3,
+      "directIndividualPages": 1,
+      "difference": 2,
+      "note": "三個950萬套房卡片可能重複；其中S21291119直接頁已讀。"
+    },
+    {
+      "community": "板橋公園世紀B區",
+      "platform": "樂屋網",
+      "displayCount": 4,
+      "directIndividualPages": 0,
+      "difference": 4,
+      "note": "4個刊登版本；其中四房案價格仍有4,888/5,198萬差異。"
+    },
+    {
+      "community": "板橋公園世紀B/C區",
+      "platform": "永慶房屋",
+      "displayCount": 3,
+      "directIndividualPages": 1,
+      "difference": 2,
+      "note": "社區頁3筆，本輪直接讀取6572663一頁。"
+    },
+    {
+      "community": "欣璞綻/唐璽欣璞綻",
+      "platform": "591",
+      "displayCount": 6,
+      "directIndividualPages": 0,
+      "difference": 6,
+      "note": "591別名社區頁顯示6筆，未取得個別頁直讀。"
+    },
+    {
+      "community": "欣璞綻",
+      "platform": "樂屋網",
+      "displayCount": 2,
+      "directIndividualPages": 0,
+      "difference": 2,
+      "note": "2個25.39坪版本，需核對戶別。"
+    },
+    {
+      "community": "欣璞綻",
+      "platform": "永慶房屋",
+      "displayCount": 0,
+      "directIndividualPages": 0,
+      "difference": 0,
+      "note": "社區待售頁0筆，不代表其他平台無案。"
+    },
+    {
+      "community": "綠如意",
+      "platform": "591",
+      "displayCount": 2,
+      "directIndividualPages": 1,
+      "difference": 1,
+      "note": "S21150491直接頁價格/坪數/樓層遮蔽。"
+    },
+    {
+      "community": "綠如意",
+      "platform": "永慶房屋",
+      "displayCount": 0,
+      "directIndividualPages": 0,
+      "difference": 0,
+      "note": "社區待售頁0筆。"
+    },
+    {
+      "community": "鑑築",
+      "platform": "591",
+      "displayCount": 2,
+      "directIndividualPages": 0,
+      "difference": 2,
+      "note": "未取得個別案件直讀。"
+    },
+    {
+      "community": "榮耀交響曲",
+      "platform": "591",
+      "displayCount": 0,
+      "directIndividualPages": 0,
+      "difference": 0,
+      "note": "本社區頁0筆。"
+    },
+    {
+      "community": "榮耀交響曲",
+      "platform": "永慶房屋",
+      "displayCount": 0,
+      "directIndividualPages": 1,
+      "difference": -1,
+      "note": "社區頁0筆，但個別詳情頁可讀；標消失待確認，不判定售出。"
+    },
+    {
+      "community": "佳元植",
+      "platform": "591",
+      "displayCount": 1,
+      "directIndividualPages": 0,
+      "difference": 1,
+      "note": "社區頁1筆高樓景觀2房車，尚未取得個別頁。"
+    },
+    {
+      "community": "板橋千禧園",
+      "platform": "591",
+      "displayCount": 0,
+      "directIndividualPages": 0,
+      "difference": 0,
+      "note": "社區待售0筆。"
+    },
+    {
+      "community": "板橋千禧園",
+      "platform": "樂屋網",
+      "displayCount": 1,
+      "directIndividualPages": 1,
+      "difference": 0,
+      "note": "一筆2,798萬、29.52坪、15F/15F個別頁。"
+    },
+    {
+      "community": "板橋吉祥花園廣場",
+      "platform": "樂屋/永慶/中信/好房網",
+      "displayCount": 0,
+      "directIndividualPages": 0,
+      "difference": 0,
+      "note": "四個社區頁均顯示0筆待售。"
+    },
+    {
+      "community": "雙喜臨門",
+      "platform": "591/好房網",
+      "displayCount": 0,
+      "directIndividualPages": 0,
+      "difference": 0,
+      "note": "591及好房網社區頁均顯示0筆待售。"
+    },
+    {
+      "community": "板橋晴",
+      "platform": "591",
+      "displayCount": 2,
+      "directIndividualPages": 1,
+      "difference": 1,
+      "note": "591社區列表可見3個卡片；S21326001直接頁已讀，價格/建坪/樓層遮蔽。"
+    },
+    {
+      "community": "板橋晴",
+      "platform": "樂屋網",
+      "displayCount": 13,
+      "directIndividualPages": 0,
+      "difference": null,
+      "note": "頁面13筆含附近推薦/其他社區，不能直接當成板橋晴13戶。"
+    },
+    {
+      "community": "永康芬揚",
+      "platform": "591",
+      "displayCount": 10,
+      "directIndividualPages": 0,
+      "difference": 10,
+      "note": "社區頁10筆，未逐案讀取。"
+    },
+    {
+      "community": "永康芬揚",
+      "platform": "樂屋網",
+      "displayCount": 17,
+      "directIndividualPages": 0,
+      "difference": 17,
+      "note": "17個刊登版本，非唯一戶數。"
+    }
+  ],
+  "crossPlatformDuplicates": [
+    {
+      "community": "板橋新巨蛋",
+      "listingIds": [
+        "信義9524XN",
+        "樂屋ehid=08d32d300679720",
+        "591 S21229015候選"
+      ],
+      "decision": "B棟7F/84.05坪主案更新為6,300萬；S21229015獨立候選",
+      "reason": "9524XN與樂屋同為84.05坪、7F/46F、四房；S21229015缺坪數/樓層/總價且車位10.19坪，不足以合併。"
+    },
+    {
+      "community": "板橋公園世紀B區",
+      "listingIds": [
+        "永慶6572663",
+        "樂屋4,888萬/74.34坪版本"
+      ],
+      "decision": "保留同一主案與來源價格差異",
+      "reason": "74.33/74.34坪、7F/12F、四房條件高度相近，但現價5,198/4,888萬不一致。"
+    },
+    {
+      "community": "板橋公園世紀B區",
+      "listingIds": [
+        "591 S21291119",
+        "591同頁其他兩個950萬卡片"
+      ],
+      "decision": "建立一筆主案，其他卡片待確認",
+      "reason": "同價950萬、12.86坪、1房候選可能重複，尚缺戶別與照片。"
+    },
+    {
+      "community": "欣璞綻",
+      "listingIds": [
+        "樂屋25.39坪2,788萬版本A",
+        "樂屋25.39坪另一版本"
+      ],
+      "decision": "保留版本差異，不強制合併",
+      "reason": "坪數相同但缺門牌/樓層/照片。"
+    },
+    {
+      "community": "板橋千禧園",
+      "listingIds": [
+        "樂屋ehid=0e207c361358437",
+        "樂居千禧園待售列表"
+      ],
+      "decision": "樂屋個別頁為主案，樂居只作列表佐證",
+      "reason": "樂居未取得個別頁，不據此合併其他來源。"
+    },
+    {
+      "community": "永康芬揚",
+      "listingIds": [
+        "住商WS76225",
+        "中信2080902"
+      ],
+      "decision": "分開保留",
+      "reason": "同為11F/14F兩房，但25.36坪含2.83坪車位與22.54坪不含車位，缺完整門牌/戶別。"
+    },
+    {
+      "community": "板橋晴",
+      "listingIds": [
+        "591 S21326001",
+        "591其他2房車候選"
+      ],
+      "decision": "S21326001獨立候選",
+      "reason": "S21326001價格/坪數/樓層遮蔽，未達高度吻合。"
+    }
+  ],
+  "communities": [
+    {
+      "name": "板橋新巨蛋",
+      "platformCounts": {
+        "591": 31,
+        "信義": 8,
+        "永慶": 10,
+        "樂屋": 13,
+        "中信": 5
+      },
+      "directPagesRead": 8,
+      "readable": 5,
+      "partial": 3,
+      "directPagesByPlatform": {
+        "591": 4,
+        "信義": 3,
+        "中信": 1
+      },
+      "issues": [
+        "591本社區31筆；與前次29筆相比平台顯示+2，但不等於新增唯一戶。",
+        "信義8筆、永慶10筆、樂屋13個版本、中信社區頁5筆；口徑不同，尚未完成逐案對帳。",
+        "B棟7F/84.05坪信義9524XN由前次6,600萬降至6,300萬，下降300萬（4.55%）。",
+        "S20999996文案門牌360號但總樓層43F，與A棟40F矛盾；棟別待確認。",
+        "S20884530屋主自售、門牌368號，依規則歸D棟；核心價格/坪數/樓層遮蔽。"
+      ],
+      "masterActiveRecords": 21,
+      "masterCandidateRecords": 11,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "板橋文化勳章",
+      "platformCounts": {
+        "591": 1
+      },
+      "directPagesRead": 1,
+      "readable": 0,
+      "partial": 1,
+      "directPagesByPlatform": {
+        "591": 1
+      },
+      "issues": [
+        "591社區頁顯示1筆；S20940094 Exa Fetch顯示有效期至2027-01-03，但Tavily Extract回傳404，列候選未確認。",
+        "S20912237前次資料仍需重新核對直接頁，本輪未把它當成新確認案件。"
+      ],
+      "masterActiveRecords": 1,
+      "masterCandidateRecords": 1,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "板橋公園世紀",
+      "platformCounts": {
+        "591_A區": 6,
+        "591_B區": 3,
+        "樂屋_B區": 4,
+        "永慶_BC區": 3
+      },
+      "directPagesRead": 2,
+      "readable": 2,
+      "partial": 0,
+      "directPagesByPlatform": {
+        "591": 1,
+        "永慶": 1
+      },
+      "issues": [
+        "A區591顯示6筆、B區3筆；B區樂屋4個版本、永慶B/C區3筆。",
+        "B區950萬元套房S21291119直接頁確認12.86坪、1房，仍有3個950萬相似卡片，待戶別/照片去重。",
+        "B區四房74.33坪、7F/12F：永慶個別頁5,198萬，樂屋列表仍4,888萬；本輪沒有新變價。"
+      ],
+      "masterActiveRecords": 4,
+      "masterCandidateRecords": 6,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "欣璞綻",
+      "platformCounts": {
+        "591_唐璽欣璞綻": 6,
+        "樂屋": 2,
+        "永慶": 0
+      },
+      "directPagesRead": 0,
+      "readable": 0,
+      "partial": 0,
+      "directPagesByPlatform": {},
+      "issues": [
+        "591唐璽欣璞綻社區頁顯示6筆；樂屋頁可見2個25.39坪版本；永慶社區待售0筆。",
+        "本輪未取得欣璞綻個別案件頁成功直讀；列表候選不計入已核實唯一戶。"
+      ],
+      "masterActiveRecords": 4,
+      "masterCandidateRecords": 1,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "綠如意",
+      "platformCounts": {
+        "591": 2,
+        "永慶": 0
+      },
+      "directPagesRead": 1,
+      "readable": 0,
+      "partial": 1,
+      "directPagesByPlatform": {
+        "591": 1
+      },
+      "issues": [
+        "591社區頁2筆、永慶社區頁0筆。",
+        "S21150491個別頁仍有效至2026-12-27，車位11.84坪平面式；價格/建坪/樓層遮蔽，舊3,080萬不沿用為現價。"
+      ],
+      "masterActiveRecords": 1,
+      "masterCandidateRecords": 3,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "鑑築",
+      "platformCounts": {
+        "591": 2
+      },
+      "directPagesRead": 0,
+      "readable": 0,
+      "partial": 0,
+      "directPagesByPlatform": {},
+      "issues": [
+        "591社區頁2筆；本輪未取得個別案件頁直接核實。",
+        "既有5,688萬大戶等資料沿用前次快照，需重新逐案確認。"
+      ],
+      "masterActiveRecords": 1,
+      "masterCandidateRecords": 1,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "榮耀交響曲",
+      "platformCounts": {
+        "591": 0,
+        "永慶": 0
+      },
+      "directPagesRead": 1,
+      "readable": 1,
+      "partial": 0,
+      "directPagesByPlatform": {
+        "永慶": 1
+      },
+      "issues": [
+        "永慶社區待售頁顯示0筆，但YC1255301個別詳情頁仍可讀；已標消失待確認，不判定售出。"
+      ],
+      "masterActiveRecords": 0,
+      "masterCandidateRecords": 0,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "佳元植",
+      "platformCounts": {
+        "591": 1,
+        "樂屋": 0
+      },
+      "directPagesRead": 0,
+      "readable": 0,
+      "partial": 0,
+      "directPagesByPlatform": {},
+      "issues": [
+        "591社區頁顯示1筆高樓景觀2房車；樂屋頁0筆。",
+        "本輪未取得個別案件直連，不能將社區列表當成逐案核實。"
+      ],
+      "masterActiveRecords": 2,
+      "masterCandidateRecords": 0,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "板橋千禧園",
+      "platformCounts": {
+        "591": 0,
+        "樂屋": 1,
+        "樂居": 1
+      },
+      "directPagesRead": 1,
+      "readable": 1,
+      "partial": 0,
+      "directPagesByPlatform": {
+        "樂屋": 1
+      },
+      "issues": [
+        "591待售0筆；樂屋1筆、樂居列表顯示1戶。",
+        "樂屋個別頁直接核實2,798萬、29.52坪、15F/15F、2房2廳1衛；車位可承租但非本案含售車位。"
+      ],
+      "masterActiveRecords": 1,
+      "masterCandidateRecords": 0,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "板橋吉祥花園",
+      "platformCounts": {
+        "樂屋": 0,
+        "永慶": 0,
+        "中信": 0,
+        "好房網": 0
+      },
+      "directPagesRead": 0,
+      "readable": 0,
+      "partial": 0,
+      "directPagesByPlatform": {},
+      "issues": [
+        "樂屋、永慶、中信、好房網社區頁均顯示0筆待售；未取得個別現售案件。"
+      ],
+      "masterActiveRecords": 0,
+      "masterCandidateRecords": 0,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "雙喜臨門",
+      "platformCounts": {
+        "591": 0,
+        "好房網": 0
+      },
+      "directPagesRead": 0,
+      "readable": 0,
+      "partial": 0,
+      "directPagesByPlatform": {},
+      "issues": [
+        "591社區待售頁0筆；好房網社區頁顯示0筆待售。"
+      ],
+      "masterActiveRecords": 0,
+      "masterCandidateRecords": 0,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "板橋晴",
+      "platformCounts": {
+        "591": 2,
+        "樂屋列表卡片": 13
+      },
+      "directPagesRead": 1,
+      "readable": 0,
+      "partial": 1,
+      "directPagesByPlatform": {
+        "591": 1
+      },
+      "issues": [
+        "591待售頁2筆；社區詳情頁可見3個候選卡片。樂屋頁13筆含附近推薦/其他社區，不能當成13個本社區戶。",
+        "S21326001個別頁仍有效至2027-01-25，2房、機械車位9.67坪、管理費無；價格/坪數/樓層遮蔽。",
+        "S20979616直接頁標題為學府宏國套房，非板橋晴，已排除錯誤社區歸屬。"
+      ],
+      "masterActiveRecords": 1,
+      "masterCandidateRecords": 4,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    },
+    {
+      "name": "永康芬揚",
+      "platformCounts": {
+        "591": 10,
+        "樂屋": 17
+      },
+      "directPagesRead": 2,
+      "readable": 2,
+      "partial": 0,
+      "directPagesByPlatform": {
+        "中信": 1,
+        "住商": 1
+      },
+      "issues": [
+        "591社區頁10筆；樂屋17個版本，版本數不等於唯一戶數。",
+        "中信2080902：1,980萬、22.54坪、11F/14F、2房；住商WS76225：2,115萬、25.36坪、11F/14F、含塔式車位2.83坪。",
+        "兩筆同樓層同格局但坪數/車位口徑不同，尚缺門牌與戶別，暫不合併。"
+      ],
+      "masterActiveRecords": 6,
+      "masterCandidateRecords": 3,
+      "uniqueAfterDedup": null,
+      "status": "partial"
+    }
+  ],
+  "unverifiedPlatforms": [
+    "591：已取得多個社區顯示數，但只有部分個別頁成功直讀；新巨蛋31筆差額27、欣璞綻6筆差額6、永康芬揚10筆差額10等未逐案核實。",
+    "信義房屋：本輪直接讀取新巨蛋3頁；未完成其餘12社區全量清單。",
+    "樂屋網：取得新巨蛋、公園世紀、欣璞綻、千禧園、吉祥花園、板橋晴、永康芬揚等列表；除千禧園外多數未逐案直讀。",
+    "樂居：僅取得佳元植/千禧園社區頁；未完成13社區逐案核實。",
+    "永慶房屋：讀取新巨蛋、板橋公園世紀B/C區、欣璞綻、綠如意、榮耀交響曲等社區頁及部分個別頁；未完成全量。",
+    "中信房屋：直接核實新巨蛋1977360及永康芬揚2080902；其餘未完成。",
+    "住商不動產：直接核實永康芬揚WS76225；其餘未完成。",
+    "台灣房屋：未完成13社區全量清單。",
+    "好房網：直接核對雙喜臨門與吉祥花園社區頁0筆；其他社區未完成。",
+    "Firecrawl：本次連線工具清單未提供Firecrawl action；Tavily Extract僅補抓部分591頁，仍有欄位遮蔽/404衝突。"
+  ],
+  "anomalies": [
+    "新巨蛋B棟信義9524XN：前次6,600萬，本輪6,300萬，確認降價300萬/4.55%；樂屋列表顯示原開價6,800萬→6,300萬。",
+    "新巨蛋S20999996門牌360號但總樓層43F，與A棟40F矛盾；仍標棟別待確認。",
+    "新巨蛋S20884530屋主自售，門牌368號，歸D棟；價格/坪數/實際樓層遮蔽。",
+    "新巨蛋S21229015與S21038916均為有效刊登但核心欄位遮蔽，保留候選不合併。",
+    "公園世紀B區永慶6572663為5,198萬，樂屋仍4,888萬；來源價差未解，不計新變價。",
+    "文化勳章S20940094：Exa Fetch顯示有效期至2027-01-03，但Tavily Extract回傳404，狀態衝突。",
+    "板橋晴S20979616直接頁標題為學府宏國套房，非板橋晴，已排除錯誤歸屬。",
+    "榮耀交響曲永慶社區待售頁0筆，但個別詳情頁仍可讀；標消失待確認，不判定售出。",
+    "永康芬揚591顯示10筆、樂屋17版本；版本數與唯一戶數不可直接相加。",
+    "千禧園591顯示0筆，樂屋顯示1筆2,798萬元；跨平台顯示差異已保留。"
+  ],
+  "websiteUpdate": {
+    "repository": "bryanko1221/trackcase",
+    "repositoryWrites": "pending",
+    "pagesDeployment": "pending",
+    "publicVerification": "pending"
+  },
+  "websiteVerification": {
+    "status": "pending",
+    "checkedAt": null,
+    "repositoryWrites": "pending",
+    "pagesDeployment": "pending",
+    "publicHomepage": "pending",
+    "dailyReport": "pending",
+    "currentReportPointer": "pending",
+    "listingsData": "pending",
+    "sourceStatus": "pending"
+  },
+  "notes": [
+    "本輪實際掃描於09:55開始，晚於原定09:00；資料時間以09:57:52為準。",
+    "全13社區均未完成跨平台唯一戶去重，uniqueAfterDedup全部保留null，不以平台顯示數推估。",
+    "只在個別頁直接讀取且仍有效者列為已確認在售；欄位遮蔽或來源狀態衝突者列候選/未核實。",
+    "一次搜尋不到或社區頁顯示0筆不代表售出；消失案件只標gone_pending。",
+    "競業名單排除永慶有刊登案件；新巨蛋S20884530為屋主自售候選，仍待核對永慶是否同戶刊登。"
+  ],
+  "countReconciliation": {
+    "known591CommunityCountTotal": 64,
+    "individualListingPagesRead": 18,
+    "targetIndividualListingPagesRead": 17,
+    "unrelatedPagesExcluded": 1,
+    "uniqueAfterDedup": null,
+    "rule": "平台顯示筆數→個別頁核實數→跨平台唯一戶數分欄；未核實不得推估。"
+  },
+  "fetchUrlRequests": null,
+  "masterActiveByCommunity": {
+    "板橋新巨蛋": 21,
+    "板橋文化勳章": 1,
+    "板橋公園世紀": 4,
+    "欣璞綻": 4,
+    "綠如意": 1,
+    "鑑築": 1,
+    "榮耀交響曲": 0,
+    "佳元植": 2,
+    "板橋千禧園": 1,
+    "板橋吉祥花園": 0,
+    "雙喜臨門": 0,
+    "板橋晴": 1,
+    "永康芬揚": 6
+  },
+  "currentPlatformCountNotes": [
+    "新巨蛋591 31筆（前次29筆，平台顯示+2，不代表新增唯一戶）",
+    "公園世紀A/B區591 6/3筆；B區另有樂屋4版本、永慶B/C區3筆",
+    "永康芬揚59110筆、樂屋17版本；不可直接合併計算"
+  ],
+  "crossPlatformDuplicateNotes": [
+    "新巨蛋B棟7F/84.05坪信義與樂屋同戶高度吻合；價格6,300萬。",
+    "公園世紀B區7F/74.33坪永慶5,198萬、樂屋4,888萬保留差異。",
+    "永康芬揚兩筆11F/14F兩房分別22.54坪與25.36坪含車位，未強制合併。"
+  ],
+  "automationSchedule": {
+    "enabled": true,
+    "interval": "daily 09:00",
+    "timezone": "Asia/Taipei"
+  },
+  "fieldReadabilityNote": "個別頁中價格/坪數/樓層欄位部分以變數遮蔽；不以搜尋摘要或社區頁冒充個別頁核實。"
+}
